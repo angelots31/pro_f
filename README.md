@@ -24,9 +24,9 @@ flowchart LR
 
 | Servicio | Rama | Plataforma | Dirección |
 |---|---|---|---|
-| Autenticación | `srv-autenticacion` | Render | PENDIENTE_URL_AUTH |
-| Gestión de personal | `srv-gestion` | Render | PENDIENTE_URL_GESTION |
-| Reportes | `srv-reportes` | Render | PENDIENTE_URL_REPORTES |
+| Autenticación | `srv-autenticacion` | Render | https://pro-f.onrender.com |
+| Gestión de personal | `srv-gestion` | Render | https://pro-f-1.onrender.com |
+| Reportes | `srv-reportes` | Render | https://pro-f-2.onrender.com |
 
 La rama `main` contiene la documentación, los scripts SQL (`parametrization/`), la colección de Postman (`postman/`) y las evidencias (`docs/`).
 
