@@ -1,0 +1,15 @@
+{
+  "name": "srv-reportes",
+  "version": "1.0.0",
+  "description": "Microservicio de reportes en PDF",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": { "start": "node src/server.js" },
+  "engines": { "node": ">=20.12.0" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pdf-lib": "^1.17.1"
+  }
+}
